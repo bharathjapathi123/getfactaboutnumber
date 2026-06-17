@@ -29,20 +29,6 @@ The Number Facts App is a simple web application that allows users to discover i
 4. The number fact is fetched and displayed on the screen.
 5. If the input field is empty, an alert message is shown.
 
-## API Used
-
-The application uses the Number Facts API:
-
-https://apis.ccbp.in/numbers-fact
-
-Example:
-https://apis.ccbp.in/numbers-fact?number=7
-
-## Project Structure
-
-├── index.html
-├── style.css
-├── script.js
 
 ## Learning Outcomes
 
